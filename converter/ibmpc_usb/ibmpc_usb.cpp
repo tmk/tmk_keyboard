@@ -70,6 +70,7 @@ uint8_t matrix_scan(void)
 #if defined(IBMPC_CLOCK_BIT1) && defined(IBMPC_DATA_BIT1)
     converter1.process_interface();
 #endif
+    return 0;
 }
 
 void led_set(uint8_t usb_led)
